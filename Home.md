@@ -36,9 +36,7 @@ Tinker's Construct (http://mods.curse.com/mc-mods/minecraft/tinkers-construct) -
 Not enough keys (http://minecraft.curseforge.com/projects/notenoughkeys) - causes problems with gun shooting/animation. Not gamebreaking/crashing but quite annoying.
 
  
-
-## Main features:
-
+## Main features
     ### Guns
         3D Models
         Recoil/reload animations
