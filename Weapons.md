@@ -25,3 +25,15 @@ Semi automatic. Mediocre damage.
 ## Submachine Gun
 Fully automatic SMG. 25 rounds. Requires SMG magazines. 2x 9mm Bullets per magazine.
 Low damage.
+
+## Sawed-Off
+Double Barrel shotgun. 2 shots per reload. High damage at close range.
+
+## Kalaschnikow
+Fully automatic assault rifle. Uses Assault Rifle Magazines. Fully automatic, strong at close range.
+
+## M4 Assault Rifle
+Fully automatic assault rifle. Has a zoom with right mouse button. Better at Range than Kalaschnikow, worse at short distance.
+
+## Bolt Action Rilfe
+Sniper Rifle with 6 shots. Has a scoped zoom with right mouse button. High damage per shot, high range, very accurate. Uses Rifle Shells directly.
