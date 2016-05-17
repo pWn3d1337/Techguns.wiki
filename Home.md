@@ -46,8 +46,7 @@ Not enough keys (http://minecraft.curseforge.com/projects/notenoughkeys) - cause
 ### Armors
 * Skins and 3D Models
 * Armor bonus systems, giving boni like +% mining speed ore movement speed
-
-### New inventory tab, compatible with Tinker's Construct. If TC is installed it will integrate into it's tab registry.
+* New inventory tab, compatible with Tinker's Construct. If TC is installed it will integrate into it's tab registry.
 
 ### New item slots and items for them
 * Face slot: wear things like a Gas Mask.
@@ -73,8 +72,10 @@ New machines that are required for crafting all the new stuff:
 * Metal press
 * Chem lab
 * Camo bench
+
 Can switch skins of some Techguns armors and Weapons. Only a few have multiple skins currently.
 * Repair bench
+
 Repair Techguns armors here. Costs less than anvil and no XP. Armors can't be destroyed but become useless when at 0 durability.
 
 ### Ore Drills
