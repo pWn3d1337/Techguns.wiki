@@ -42,10 +42,13 @@ Not enough keys (http://minecraft.curseforge.com/projects/notenoughkeys) - cause
 * Recoil/reload animations
 * Muzzle flashes
 * First and 3rd person
+
 ### Armors
 * Skins and 3D Models
 * Armor bonus systems, giving boni like +% mining speed ore movement speed
+
 ### New inventory tab, compatible with Tinker's Construct. If TC is installed it will integrate into it's tab registry.
+
 ### New item slots and items for them
 * Face slot: wear things like a Gas Mask.
 * Back slot: Glider and jetpack.
@@ -54,13 +57,16 @@ Not enough keys (http://minecraft.curseforge.com/projects/notenoughkeys) - cause
 
 ### Damage System
 * Different damage types and armor values against each type.
+
 ### NPCs
 * New hostile NPCs that use guns too.
 * Turrets that can use guns.
+
 ### Death Effects
 * Brutal animations like gore or dissolving.
 * DISABLED in config by default!
 * Must be enabled in config, not going to explain how you do that. No gore for kiddies, sry.
+
 ### Machines
 New machines that are required for crafting all the new stuff:
 * Ammo press
@@ -70,8 +76,10 @@ New machines that are required for crafting all the new stuff:
 Can switch skins of some Techguns armors and Weapons. Only a few have multiple skins currently.
 * Repair bench
 Repair Techguns armors here. Costs less than anvil and no XP. Armors can't be destroyed but become useless when at 0 durability.
+
 ### Ore Drills
 Multiblock machines that generate ores out of clusters (Ore clusters spawn in the world, see section about configuration for making them spawn). Ore clusters last forever but drills are not free and require power. The amount of ores/time that can be get out of a cluster is limited. Effectiveness is configurable.
+
 ### Configuration
 * Configure spawn rates
 * Configure if common ores should be added (lead, copper, steel, etc) (disabled by default)
