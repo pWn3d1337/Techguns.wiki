@@ -1,14 +1,15 @@
 # List of Weapons
 All Weapons have tooltips ingame showing their stats.  
-Explanation:  
-Ammo: <ITEM NAME> : the item required for reloading.   
-DamageType: <TYPE> : the damage type this weapon has, see article about Damage System.  
-Damage: <MAX> - <MIN>: the damage this weapon deals, the max damage is dealt close range, the min damage on targets far away.  
-Damage(x <Number of Bullets>): <MAX> - <MIN>: if a gun shoots more than 1 bullet per shot (like a shotgun), the number of projectiles is shown. Each individual projectile does the displayed damage.  
-Range: <MAX>-<MIN>-<DISSAPEAR>: The 3 range values mean the following, up to <MAX> the projectile does full damage, between <MAX> and <MIN> the damage is interpolated lineary, from <MIN> onwards the projectile does minimal damage until it <DISSAPEAR> where it's deleted.  
-Spread <VALUE>: spread is how accurate the weapon is. The value descibes how much the angle of the shot might be randomly off.  
-ClipSize <#BULLETS>: How many bullets the weapon can shoot before reloading.  
-ReloadTime <TIME>s: How long reloading takes.  
+
+### Explanation:  
+Ammo: _ITEM_NAME_ : the item required for reloading.   
+DamageType: _TYPE_ : the damage type this weapon has, see article about Damage System.  
+Damage: _MAX_ - _MIN_: the damage this weapon deals, the max damage is dealt close range, the min damage on targets far away.  
+Damage(x _NUMBER_OF_PROJECTILES_): _MAX_ - _MIN_: if a gun shoots more than 1 bullet per shot (like a shotgun), the number of projectiles is shown. Each individual projectile does the displayed damage.  
+Range: _MAX_ - _MIN_-_DISSAPEAR_: The 3 range values mean the following, up to _MAX_ the projectile does full damage, between _MAX_ and _MIN_ the damage is interpolated lineary, from _MIN_ onwards the projectile does minimal damage until _DISSAPEAR_ where it's deleted.  
+Spread _VALUE_: spread is how accurate the weapon is. The value descibes how much the angle of the shot might be randomly off.  
+ClipSize _#BULLETS_: How many bullets the weapon can shoot before reloading.  
+ReloadTime _TIME_ s: How long reloading takes.  
 
 
 
