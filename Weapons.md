@@ -37,3 +37,12 @@ Fully automatic assault rifle. Has a zoom with right mouse button. Better at Ran
 
 ## Bolt Action Rilfe
 Sniper Rifle with 6 shots. Has a scoped zoom with right mouse button. High damage per shot, high range, very accurate. Uses Rifle Shells directly.
+
+## LMG
+Fully automatic light machine gun, has a red dot sight like M4 (zoom without scope). High ROF, big magazine.
+
+## AS50
+Very powerful semi automatic Sniper rifle. Needs high caliber round for it's magazines. Has a scope, high damage and range.
+
+## Combat Shotgun
+Pumpgun with 8 shots. Similar too Sawed-off but with a bigger magazine.
