@@ -8,3 +8,6 @@ The turret has 9 input slots on the left side, 9 output slots on the right side 
 * Armor slot: put a turret armor in there, currently there are iron, steel, obsidian steel and carbon armor. They provide 5,10,15,20 points of armor to the turret.
 
 ## Turret AI
+Currently Turrets only attack hostile NPCs. Players are nerver explicitely targeted. This might change in a later version, but since the mod has no faction system yet, turrets are PvE only. _Beware: Turrets might still kill people if they stand in the way between the turret and a target._
+
+Turrets can only shoot around ~45° up or down. Putting them on high walls might be inefficient against targets near the wall.
