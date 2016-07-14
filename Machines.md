@@ -7,6 +7,9 @@ It does not matter, the machine knows what to put where.
 Most Machines have an upgrade slot. This is the bottom right slot.
 * Upgrade Slot: up to 7 _Machine Upgrade (Stack Operation)_. Each upgrade increases the amount of simultaneous operations. 3 Upgrades: Each operation is done x4 if possible (enough input items). All recipe costs and power costs are x4 then.
 
+### Power
+The machines need power to run, this requires to have some mod that produces RF and allows transportation.
+
 ### Redstone control
 Most machines have a redstone controll button on the top left. There are three modes: ignore, high and low. On ignore the machine is working no matter what redstone signal it has. High: only runs when it has a signal, low: only runs when it does not have a signal. The red and the green light indicate if the current setting and redstone signal cause the machine to work or not.
 
