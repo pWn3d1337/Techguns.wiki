@@ -1,7 +1,7 @@
-# List of Weapons
+# Weapons
 All Weapons have tooltips ingame showing their stats.  
 
-### Explanation:  
+### Tooltip Explanation:  
 Ammo: _ITEM_NAME_ : the item required for reloading.   
 DamageType: _TYPE_ : the damage type this weapon has, see article about Damage System (NOT WRITTEN YET).  
 Damage: _MAX_ - _MIN_: the damage this weapon deals, the max damage is dealt close range, the min damage on targets far away.  
@@ -11,8 +11,8 @@ Spread _VALUE_: spread is how accurate the weapon is. The value descibes how muc
 ClipSize _NUMBER_OF_BULLETS_: How many bullets the weapon can shoot before reloading.  
 ReloadTime _TIME_ s: How long reloading takes.  
 
-
-
+### Reloading Behaviour
+Guns reload when you try to shoot while they are empty. There is also a force reload keybind (Default 'r'). When you do a forced reload you might lose some ammo. If it's possible the game gives you back some ammo. For example: Assault Rifle Magazines need 3 Rifle bullets to craft. The rifles have 30 bullets per magazine, if you reload >= 20, you get back 2 bullets, if you reload >=10 you get 1 bullets and no bullets if you reload with lower bullets left. The combat shotgun for example can always be reloaded without any loss because it needs 1 bullet per shot. Full guns cannot be force reloaded.
 
 ## Handgun
 Very cheap and early game weapon. Shoots stone bullets that have gravity.
