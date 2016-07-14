@@ -1,5 +1,9 @@
 # Techguns Single Block Machines
 
+###Side Config
+_Which side of the Block is which slot?_
+It does not matter, the machine knows what to put where.
+
 ## Ammo Press
 The Ammo Press is a early game machine that is used for crafting the basic ammo types: _9mm Bullets_, _Shotgun shells_, _Rifle Bullets_ and _High Caliber Rounds_.
 
