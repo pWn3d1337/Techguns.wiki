@@ -11,10 +11,10 @@ The turret has 9 input slots on the left side, 9 output slots on the right side 
 Currently Turrets only attack hostile NPCs. Players are nerver explicitely targeted. This might change in a later version, but since the mod has no faction system yet, turrets are PvE only. _Beware: Turrets might still kill people if they stand in the way between the turret and a target._
 
 Range Classes:
-MELEE: Chainsaw, powerhammer. Can only attack ~2-3 blocks.
-CLOSE: ~12 blocks range. handcannon, shotguns, flamethrower
-SHORT: ~18 blocks range. Biogun, SMG, revolver, PDW, sonic rifle.
-FAR: ~36 blocks range. Bolt action and AS50
-MEDIUM: ~24 blocks range. All the other rifles, rocket launcher, so everything else not in the other categories.
+* MELEE: Chainsaw, powerhammer. Can only attack ~2-3 blocks.
+* CLOSE: ~12 blocks range. handcannon, shotguns, flamethrower
+* SHORT: ~18 blocks range. Biogun, SMG, revolver, PDW, sonic rifle.
+* FAR: ~36 blocks range. Bolt action and AS50
+* MEDIUM: ~24 blocks range. All the other rifles, rocket launcher, so everything else not in the other categories.
 
 Turrets can only shoot around ~45° up or down. Putting them on high walls might be inefficient against targets near the wall.
