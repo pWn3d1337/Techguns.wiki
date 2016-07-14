@@ -19,4 +19,10 @@ The machine has 3 input slots, 1 upgrade slot and 1 output slot.
 * With the 2 buttons ('<' and '>') the type of ammo that is produced is changed, the resource costs are always the same, but the output amount differs per type.
 
 ## Metal Press
+Also an early buildable machine that is used to produce metal plates. Later it is used to produce some more advanced materials and ammo.
+
+The machine has 2 input slots, 1 upgrade slot and 1 output slot.
+* Input Slots: Most recipes allow swapping between what item is in slot 1 or 2.
+* Stack Split button: If on, the machine will split and item stack in one slot if the other slot is empty and there is a recipe that needs the same item in both slots, this is for easy automation of plate production mostly.
+
 ## Chemical Laboratory
