@@ -39,3 +39,6 @@ It has 2 input slots, 1 Flask slot (Currently not used in any recipe), 1 output 
 * Output Tank: If a recipe produces a liquid, it will be put there. The tank must be able to hold the liquid for such an operation to start, so either it is empty or contains the same liquid and has enough space left. If a recipe does not produce a liquid, it does not matter what content the output tank has.
 * Dump Buttons: above each tank there is a 'x' button that deletes the content of the tank. The fluid is lost.
 * Toggle Drain Tank Button: Toggles which tank is drained by pipes (from any sides). This is the output tank by default, but it can be switched to the input tank to drain a liquid out of it.
+
+## Charging Station
+Needed a bit later in the game, this quite simple machine is used to charge energy cells. It can also charge items implementing the RF api. It has 1 input slot, 1 output slot and 1 upgrade slot.
