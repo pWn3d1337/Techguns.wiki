@@ -26,3 +26,10 @@ The machine has 2 input slots, 1 upgrade slot and 1 output slot.
 * Stack Split button: If on, the machine will split and item stack in one slot if the other slot is empty and there is a recipe that needs the same item in both slots, this is for easy automation of plate production mostly.
 
 ## Chemical Laboratory
+The chemical laboratory is also quite cheap to build and has slightly more complex recipes involving liquids.
+It has 2 input slots, 1 Flask slot (Currently not used in any recipe), 1 output slot, 1 upgrade slot, 1 input tank and 1 output tank.
+* Input Slots: for input items, like the metal press, most recipes requiring 2 items allow them to be swapped.
+* Input Tank: Liquid input, if a recipe does not require an input liquid, it does not matter if something is in there or not. No need to empty the tank. But most recipes need a liquid input.
+* Output Tank: If a recipe produces a liquid, it will be put there. The tank must be able to hold the liquid for such an operation to start, so either it is empty or contains the same liquid and has enough space left. If a recipe does not produce a liquid, it does not matter what content the output tank has.
+* Dump Buttons: above each tank there is a 'x' button that deletes the content of the tank. The fluid is lost.
+* Toggle Drain Tank Button: Toggles which tank is drained by pipes (from any sides). This is the output tank by default, but it can be switched to the input tank to drain a liquid out of it.
