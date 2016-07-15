@@ -4,6 +4,9 @@
 ### Multiblock behaviour
 3 Types of blocks, Controller, Glass and Housing. Required are 4 glass, 3 housing and 1 Controller. To build one you make a 2x2 of housings with a controller in the right front side where it should face. Then you need to build a 2x2 of glass on top of it. Right click the controller to form the multiblock.
 
+### Side config
+All inputs/outputs are on the bottom layer (housing blocks) on any side.
+
 ### The machine
 The fabricator is needed to build more advanced stuff. It requires nether stuff to be built. Cybernetic parts drop of cyber demons in the nether.
 
@@ -16,3 +19,24 @@ Inputs from left to right:
 * Input 4: Plate slot. Metal plates or Plastic.
 
 Again, the machine knows what to put where with 'Shift+click' or through piping. 
+
+## Reaction Chamber
+Currently the most complex machine in the mod.
+
+### Multiblock behaviour
+3 Types of blocks, Controller, Glass and Housing. Required are 18 glass, 17 housing and 1 controller. 
+To build the base layer you need a 3x3 of housings, with the controller in the middle of the front side(so 8 housings and 1 controller). Then you build two layers of 3x3 with glass, and finally a 3x3 layer with housings on top. To form it, right click the controller.
+
+### Side config
+Power must be put into through the top middle block. Items and liquid are input/output through the 4 blocks in the middle of the sides of the bottom layer. Piping from the bottom is also valid on those 4 blocks.
+
+### The machine
+The Reaction Chamber has 1 input slot, 1 input tank, 4 output slots and a Focus slot.
+* Input slot: Item for the reaction
+* Focus slot: Place a reaction chamber focus here, currently there is only 1 implemented type, the Heat Ray focus. This item is never used.
+* Input tank: Liquid input.
+
+Also the reaction chamber has values that can be changed with buttons. The liquid level and the intensity value.
+#### Liquid level: Defines how much liquid should go in, every 10% is 1 Bucket, so between 1 and 10 buckets.
+Piping bevahiour: The machine allows only liquid up to the selected level in, and allows draining of liquid that is higher than the selected level. The recommended setup is having a pipe filling it and a second pipe draining it back to the same tank.
+#### Intensity:
