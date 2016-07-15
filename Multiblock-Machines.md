@@ -2,7 +2,7 @@
 
 ## Fabricator
 ### Multiblock behaviour
-3 Types of blocks, Controller, Glass and Housing. Required are 4 glass, 3 housing and 1 Controller. To build one you make a 2x2 of housings with a controller in the right front side where it should face. Then you need to build a 2x2 of glass on top of it. Right click the controller to form the multiblock.
+3 Types of blocks, _Controller_, _Glass_ and _Housing_. Required are 4 _Glass_, 3 _Housing_ and 1 _Controller_. To build one you make a 2x2 of housings with a controller in the right front side where it should face (3 housing, 1 controller). Then you need to build a 2x2 of fabricator glass on top of it. Right click the controller to form the multiblock.
 
 ### Side config
 All inputs/outputs are on the bottom layer (housing blocks) on any side.
