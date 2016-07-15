@@ -30,9 +30,13 @@ Cofhlib (http://minecraft.curseforge.com/projects/cofhlib) - for RF API
 
 Cofhcore (http://minecraft.curseforge.com/projects/cofhcore) - for world spawning
 
-Some mods that provide power generation, cables, add common ore types.
 
- 
+
+Some mods that provide power generation, cables, add common ore types.
+Like:
+Thermal Foundation (http://minecraft.curseforge.com/projects/thermal-foundation)
+Thermal Expansion (http://minecraft.curseforge.com/projects/thermalexpansion)
+Mekanism (http://aidancbrady.com/mekanism/download/) 
 
 ## Optional:
 
@@ -97,7 +101,7 @@ Multiblock machines that generate ores out of clusters (Ore clusters spawn in th
 * Enable death effects.
 * ...
 * Ore cluster World spawning:
-use cofhcore ore spawning. A config file for ore clusters is provided in the download section, put this file into "/config/cofh/world" folder. Unfortunately curse does reject a .json file, I'm looking for a way to provide it. Disable the clusters for types of ores your world currently does not have. Currently the most common ores from techmods are supported.
+use cofhcore ore spawning. A config file for ore clusters is provided at (https://github.com/pWn3d1337/Techguns/wiki/Ore-Cluster-Worldspawn). Currently the most common ores from techmods are supported.
 
 ## Forum Post:
 http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/wip-mods/2667317-techguns
