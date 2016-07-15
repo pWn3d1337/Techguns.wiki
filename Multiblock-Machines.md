@@ -50,6 +50,9 @@ Piping bevahiour: The machine allows only liquid up to the selected level in, an
 The strength of the beam focus [0-10], must be set to the value the recipe needs to start a recipe. This value may change during an operation and must be changed to match the new indicated value.
 
 ### The Reaction Progress.
+
+![Reaction Progress](http://media-elerium.cursecdn.com/attachments/64/966/rc_progress.png)
+
 #### inputs must match
 * Liquid must be correct and liquid level must be set and match the liquid amount.
 * The correct focus must be put in the machine
