@@ -14,4 +14,5 @@ Inputs from left to right:
 * Input 2: 'Wire' slot. Wires or chipsets go there.
 * Input 3: 'Powder' slot. Redstone, lapis, or mechanical parts
 * Input 4: Plate slot. Metal plates or Plastic.
+
 Again, the machine knows what to put where with 'Shift+click' or through piping. 
