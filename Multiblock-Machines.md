@@ -41,3 +41,14 @@ Also the reaction chamber has values that can be changed with buttons. The liqui
 Piping bevahiour: The machine allows only liquid up to the selected level in, and allows draining of liquid that is higher than the selected level. The recommended setup is having a pipe filling it and a second pipe draining it back to the same tank.
 #### Intensity:
 The strength of the beam focus [0-10], must be set to the value the recipe needs to start a recipe. This value may change during an operation and must be changed to match the new indicated value.
+
+### The Reaction Progress.
+#### inputs must match
+* Liquid must be correct and liquid level must be set and match the liquid amount.
+* The correct focus must be put in the machine
+* The correct intensity must be set.
+
+During the Reaction there are 2 progress bars. The green bar is called the 'completion' and the red bar is the maximum time. The goal for a recipe is to reach the needed completion before the maximum time is reached. The time progresses smoothly while every 3 seconds the reaction has a tick. During a tick the reaction checks if all settings are correct (liquid, focus, liquid level, power). If everything is ok, the recipe gains 1 point of completion, the amount needed per recipe varies. At the end of the tick the required intensity may jump randomly (not every recipe jumps, some may be stable), and the intensity must be corrected until the next ticks (3 seconds), or the next tick will not add completion. 
+When a recipe is finished, liquid is consumed, this value is individual per recipe and usually lower than the liquid level, so for example only 1 bucket is consumed, but 4 buckets of liquid must be in the chamber.
+
+Failure case: If the maximum time is reached before the required completion is needed, the input item is lost. There might be more severe consequences to recipes in the future like an explosion of the reaction chamber ;-).
