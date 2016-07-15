@@ -13,3 +13,18 @@ _Note: Ore drills can be built in any direction, this description explains it as
 * fill the side frame. Now fill the outer blocks of the side frames with scaffold blocks.
 * place the controller. Now place the controller in the middle on top. The controller is the central tile entity, power and item outputs must go there.
 * right click the controller to form. Now put a drill item inside the controller in the gui, close the gui and right click it again. _Note: the small drill is for a mini drill with only a rod and a controller on top. The medium drill is for 1xN and 3x3xN drills (Inner size!, so 3x3 drill size = 5x5 frame). The large drill is for 5x5 and 7x7 drills. Which also concludes that the maximum frame size is 9x9._
+
+## Size Restrictions
+### Radius dependent
+The radius is the radius of the block with the center.
+* Radius 0: 1x1x1 drill, just rod with controller on top
+* Radius 1: 1x1xN drill (3x3 frame)
+* Radius 2: 3x3xN drill (5x5 frame)
+* Radius 3: 5x5xN drill (7x7 frame)
+* Radius 4: 7x7xN drill (9x9 frame)
+#### Minimum sizes in height
+* Radius 1: at least 1 engine and 2 rod blocks
+* Radius 2: at least 2 engine and 3 rod blocks
+* Radius 3&4: as 2, but at least same height as radius. (so at least 7x7x7 frame or 9x9x9 frame)
+
+ 
