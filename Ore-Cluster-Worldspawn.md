@@ -1,6 +1,6 @@
 # Ore Clusters
 To get Ore clusters spawn in your world you need to use COFH core world spawning.
-Place a new file into '/config/cofh/world' folder and name it anyway you want (end with .json) and paste the following code:
+Place a new file into '/config/cofh/world' folder and name it anyway you want (end with .json) and paste the following code, you can disable clusters of ores you don't have or change the rarity. If you have a cluster enabled but don't have the ore, they will have black color and provide cobblestone, no crash will happen.
 
 	{
 		"ironcluster": {
