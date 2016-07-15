@@ -25,6 +25,8 @@ Again, the machine knows what to put where with 'Shift+click' or through piping.
 ## Reaction Chamber
 Currently the most complex machine in the mod.
 
+![Finished Reaction Chamber](http://media-elerium.cursecdn.com/attachments/64/963/finished_rc.png)
+
 ### Multiblock behaviour
 3 Types of blocks, Controller, Glass and Housing. Required are 18 glass, 17 housing and 1 controller. 
 To build the base layer you need a 3x3 of housings, with the controller in the middle of the front side(so 8 housings and 1 controller). Then you build two layers of 3x3 with glass, and finally a 3x3 layer with housings on top. To form it, right click the controller.
