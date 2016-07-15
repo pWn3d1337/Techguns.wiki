@@ -4,7 +4,7 @@
 ### Multiblock behaviour
 3 Types of blocks, _Controller_, _Glass_ and _Housing_. Required are 4 _Glass_, 3 _Housing_ and 1 _Controller_. To build one you make a 2x2 of housings with a controller in the right front side where it should face (3 housing, 1 controller). Then you need to build a 2x2 of fabricator glass on top of it. Right click the controller to form the multiblock.
 
-![Reaction Chamber](http://media-elerium.cursecdn.com/attachments/64/962/reaction_chamber_building.png)
+![Fabricator](http://media-elerium.cursecdn.com/attachments/64/960/fabricator.png)
 
 ### Side config
 All inputs/outputs are on the bottom layer (housing blocks) on any side.
@@ -28,6 +28,8 @@ Currently the most complex machine in the mod.
 ### Multiblock behaviour
 3 Types of blocks, Controller, Glass and Housing. Required are 18 glass, 17 housing and 1 controller. 
 To build the base layer you need a 3x3 of housings, with the controller in the middle of the front side(so 8 housings and 1 controller). Then you build two layers of 3x3 with glass, and finally a 3x3 layer with housings on top. To form it, right click the controller.
+
+![Reaction Chamber](http://media-elerium.cursecdn.com/attachments/64/962/reaction_chamber_building.png)
 
 ### Side config
 Power must be put into through the top middle block. Items and liquid are input/output through the 4 blocks in the middle of the sides of the bottom layer. Piping from the bottom is also valid on those 4 blocks.
