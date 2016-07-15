@@ -22,7 +22,7 @@ The radius is the radius of the block with the center.
 * Radius 2: 3x3xN drill (5x5 frame)
 * Radius 3: 5x5xN drill (7x7 frame)
 * Radius 4: 7x7xN drill (9x9 frame)
-#### Minimum sizes in height
+### Minimum sizes in height
 * Radius 1: at least 1 engine and 2 rod blocks
 * Radius 2: at least 2 engine and 3 rod blocks
 * Radius 3&4: as 2, but at least same height as radius. (so at least 7x7x7 frame or 9x9x9 frame)
