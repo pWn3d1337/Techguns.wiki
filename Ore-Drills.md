@@ -1,0 +1,2 @@
+# Ore Drills
+Ore drills are a way to get infinite amount of ores but in a more interesting way than a laser drill. You need to find Ore Clusters in the world and build an ore drill on it. They consume quite a lot of power and produce a specific amount of ore/hour depending on the size of the drill, the cluster and the type of the ore.
