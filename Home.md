@@ -32,8 +32,8 @@ Cofhcore (http://minecraft.curseforge.com/projects/cofhcore) - for world spawnin
 
 
 
-Some mods that provide power generation, cables, add common ore types.
-Like:
+Some mods that provide power generation, cables, add common ore types. Like:
+
 Thermal Foundation (http://minecraft.curseforge.com/projects/thermal-foundation)
 
 Thermal Expansion (http://minecraft.curseforge.com/projects/thermalexpansion)
