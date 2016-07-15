@@ -33,7 +33,7 @@ The radius is the radius of the block with the center.
 * _effectiveMininglevel_ = [Level of Drill (steel=1,obsidian steel=2,carbon=3)] + [radius (0-4)] - [mining level of ore type]. If the effective mininglevel is <0, the drill will put out cobblestone.
 * _effectiveclustersize_  = Minimum of [Clustersize] and [Drillsize]. Clustersize is # of blocks in cluster. Drillsize is the height of the drill (rod+engine).
 
-**orePerHour** = ([_effectiveclustersize_*3]+[_effectiveclustersize_ \* _effectivemininglevel_ \* 0.5]) \* [CONFIG_MULTIPLIER]
+**orePerHour** = ([_effectiveclustersize_*3]+[_effectiveclustersize_ * _effectivemininglevel_ \* 0.5]) \* [CONFIG_MULTIPLIER]
 
 **RF/tick** = 80 * [orePerHour] * [radius (1-4)] * [CONFIG_MULTIPLIER]
  
