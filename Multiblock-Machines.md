@@ -6,10 +6,12 @@
 
 ### The machine
 The fabricator is needed to build more advanced stuff. It requires nether stuff to be built. Cybernetic parts drop of cyber demons in the nether.
+
 The fabricator has 4 input slots, 1 output slot and a upgrade slot.
+
 Inputs from left to right:
-*Input 1: the general input slot.
-*Input 2: 'Wire' slot. Wires or chipsets go there.
-*Input 3: 'Powder' slot. Redstone, lapis, or mechanical parts
-*Input 4: Plate slot. Metal plates or Plastic.
+* Input 1: the general input slot.
+* Input 2: 'Wire' slot. Wires or chipsets go there.
+* Input 3: 'Powder' slot. Redstone, lapis, or mechanical parts
+* Input 4: Plate slot. Metal plates or Plastic.
 Again, the machine knows what to put where with 'Shift+click' or through piping. 
