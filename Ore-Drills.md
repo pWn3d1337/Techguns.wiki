@@ -34,5 +34,6 @@ The radius is the radius of the block with the center.
 * _effectiveclustersize_  = Minimum of [Clustersize] and [Drillsize]. Clustersize is # of blocks in cluster. Drillsize is the height of the drill (rod+engine).
 
 **orePerHour = ([_effectiveclustersize_*3]+[_effectiveclustersize_*_effectivemininglevel_*0.5])*[CONFIG_MULTIPLIER]**
+
 **RF/tick = 80 * [orePerHour] * [radius (1-4)] * [CONFIG_MULTIPLIER]**
  
