@@ -5,7 +5,16 @@ Techguns is a survival based tech mod that adds guns, armors and many more thing
 
 Techguns is in an alpha stage and not well tested. Do not put it on a long running server. It might destroy something.
 
+## New Version Information:
+
+### World spawning:
+Techguns spawns some structures in the world, if you don't want them disable them in the config file (config/Techguns.cfg): 'B:SpawnStructures=true' in section general. Note: don't attack military bases without decent armour. To make NPC's stop spawning in military bases you must destroy the flag. It just could happen that they don't like that and send out something after you ;-).
  
+### NPC Spawning.
+Techguns uses now a danger system, that means more dangerous npc's may spawn further away from the worldspawn. Hot and cold biomes are also more dangerous. Don't start in a desert.
+If you don't like some NPCs you can change the spawn weights in the config file.
+
+
 
 ## Requirements:
 
