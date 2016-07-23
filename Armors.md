@@ -11,3 +11,6 @@ Those armors have additionally a power value. They still have durability like un
 
 As most techguns items, the chest takes the required item from your inventory and automatically reloads itself.
 These are currently Energy Cells for RF armors, and Compressed Air Tanks for the steam power armor (the only one using that type currently).
+
+## Damage Types
+Techguns adds damage type, instead of all damage beeing the same. This means there are different armor values against each damage type. The rest is like in vanilla where 1 Point of armor = 4% reduction. Armor values can be float in techguns and are not limited to round numbers.
