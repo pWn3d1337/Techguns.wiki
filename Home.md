@@ -3,9 +3,18 @@ Techguns is a survival based tech mod that adds guns, armors and many more thing
 
 ## State of Development:
 
-Techguns is in an alpha stage and not well tested. Do not put it on a long running server. It might destroy something.
+Techguns is in beta now. It should work on a dedicated server, no one can ever be sure, but It was testet on a dedicated server for a few days and did not cause problems.
 
 ## New Version Information:
+Have a look at the config file. <Your Minecraft instance>/config/Techguns.cfg
+You can enable copper and lead, steel smelting etc, if you don't have other mods that add it.
+New option: machines need no power, if this is set to true machines behave as they are at full RF all the time.
+
+### Gore is enabled by default!!!
+If you don't want gore disable it in config file!, this is clientside, and independent from a dedicated server.
+
+### Ore clusters
+If you want to have ore clusters spawned in your world, read this: [https://github.com/pWn3d1337/Techguns/wiki/Ore-Cluster-Worldspawn](Ore Cluster Worldspawn)
 
 ### World spawning:
 Techguns spawns some structures in the world, if you don't want them disable them in the config file (config/Techguns.cfg): 'B:SpawnStructures=true' in section general. Note: don't attack military bases without decent armour. To make NPC's stop spawning in military bases you must destroy the flag. It just could happen that they don't like that and send out something after you ;-).
