@@ -10,6 +10,8 @@ Have a look at the config file. <Your Minecraft instance>/config/Techguns.cfg
 You can enable copper and lead, steel smelting etc, if you don't have other mods that add it.
 New option: machines need no power, if this is set to true machines behave as they are at full RF all the time.
 
+## **New config entries have been added, start at least once with new version to have them generated or delete config file (Techguns.cfg)**
+
 ### Gore is enabled by default!!!
 If you don't want gore disable it in config file!, this is clientside, and independent from a dedicated server.
 
