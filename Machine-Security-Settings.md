@@ -1,4 +1,4 @@
-# Permission Settings
+# Machine Security Settings
 Machines now have a lock-button that has 3 states.
 * Green open lock -> public
 * yellow half closed lock -> friends
