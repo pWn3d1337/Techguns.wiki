@@ -44,6 +44,7 @@ Cofhlib (http://minecraft.curseforge.com/projects/cofhlib) - for RF API
 
 Cofhcore (http://minecraft.curseforge.com/projects/cofhcore) - for world spawning
 
+FTB Utilities (https://minecraft.curseforge.com/projects/ftb-utilities) - When playing on a server where not everybody is allied, Turrets can use the friends system and attack unfriendly players.
 
 
 Some mods that provide power generation, cables, add common ore types. Like:
