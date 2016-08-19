@@ -8,7 +8,7 @@ The turret has 9 input slots on the left side, 9 output slots on the right side 
 * Armor slot: put a turret armor in there, currently there are iron, steel, obsidian steel and carbon armor. They provide 5,10,15,20 points of armor to the turret.
 
 ## Turret AI
-Currently Turrets only attack hostile NPCs. Players are nerver explicitely targeted. This might change in a later version, but since the mod has no faction system yet, turrets are PvE only. _Beware: Turrets might still kill people if they stand in the way between the turret and a target._
+Currently Turrets attack hostile NPCs. They can also attack players depedending on the security setting, read [this Page](https://github.com/pWn3d1337/Techguns/wiki/Machine-Security-Settings) for details. _Beware: Turrets might still kill friendly people if they stand in the way between the turret and a target._
 
 Range Classes:
 * MELEE: Chainsaw, powerhammer. Can only attack ~2-3 blocks.
