@@ -121,4 +121,6 @@ Multiblock machines that generate ores out of clusters (Ore clusters spawn in th
 use cofhcore ore spawning. A config file for ore clusters is provided at (https://github.com/pWn3d1337/Techguns/wiki/Ore-Cluster-Worldspawn). Currently the most common ores from techmods are supported.
 
 ## Forum Post:
+http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2728771
+(Old WIP Forum Thread)
 http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/wip-mods/2667317-techguns
