@@ -10,7 +10,7 @@ No matter what setting, only the owner can change the security setting.
 Anybody can access the machine.
 
 ### Friends
-If FTBUtilities is installed, only friends can access, if FTBU is not installed, all players are considered friendly, therefore friends is equal to public.
+If FTBUtilities ([link to mod](https://minecraft.curseforge.com/projects/ftb-utilities)) is installed, only friends can access, if FTBU is not installed, all players are considered friendly, therefore friends is equal to public.
 
 ### Private
 Only the owner of the machine, this is the player who places it, can open the gui.
