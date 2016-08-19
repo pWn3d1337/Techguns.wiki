@@ -3,7 +3,10 @@ Techguns is a survival based tech mod that adds guns, armors and many more thing
 
 ## State of Development:
 
-Techguns is in beta now. It should work on a dedicated server, I can't guarantee that it does nothing bad, but It was tested on a dedicated server for a few days and did not cause problems.
+Techguns is in beta now. It should work on a dedicated server, up to now, no severe Bugs were reported. Still no guarantess for anything ;-)
+
+## Beta Update 1.1.0
+see changelog [Beta 1.1.0](https://github.com/pWn3d1337/Techguns/wiki/Changelog)
 
 ## New Version Information:
 Have a look at the config file. <Your Minecraft instance>/config/Techguns.cfg
