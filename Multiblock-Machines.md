@@ -45,7 +45,7 @@ The Reaction Chamber has 1 input slot, 1 input tank, 4 output slots and a Focus 
 Also the reaction chamber has values that can be changed with buttons. The liquid level and the intensity value.
 #### Liquid level:
 Defines how much liquid should go in, every 10% is 1 Bucket, so between 1 and 10 buckets.
-Piping bevahiour: The machine allows only liquid up to the selected level in, and allows draining of liquid that is higher than the selected level. The recommended setup is having a pipe filling it and a second pipe draining it back to the same tank.
+Piping behaviour: The machine allows only liquid up to the selected level in, and allows draining of liquid that is higher than the selected level. The recommended setup is having a pipe filling it and a second pipe draining it back to the same tank.
 #### Intensity:
 The strength of the beam focus [0-10], must be set to the value the recipe needs to start a recipe. This value may change during an operation and must be changed to match the new indicated value.
 
