@@ -1,0 +1,9 @@
+# Modpack Policy
+
+Curse modpacks: yes, since it's already hosted here.
+
+Distribution with ATLauncher, FTBLauncher, Technic Launcher: yes. (That's all the modpack hosters I know of).
+
+Rehosting on chinese/russian sides: no, but they don't care and will do it anyway.
+
+Private packs: Doesn't matter what I say because its private anyway.
