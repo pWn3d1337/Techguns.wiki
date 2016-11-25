@@ -1,6 +1,6 @@
 # Modpack Policy
 
-Curse modpacks: yes, since it's already hosted here.
+Curse modpacks: yes, since it's already hosted there.
 
 Distribution with ATLauncher, FTBLauncher, Technic Launcher: yes. (That's all the modpack hosters I know of).
 
