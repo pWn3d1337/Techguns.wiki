@@ -93,8 +93,7 @@ Not enough keys (http://minecraft.curseforge.com/projects/notenoughkeys) - cause
 
 ### Death Effects
 * Brutal animations like gore or dissolving.
-* DISABLED in config by default!
-* Must be enabled in config, not going to explain how you do that. No gore for kiddies, sry.
+* can be disabled in config file. Clientside.
 
 ### Machines
 New machines that are required for crafting all the new stuff:
