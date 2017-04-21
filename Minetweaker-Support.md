@@ -260,13 +260,14 @@ When adding recipes, null is not valid, pass a stacksize of 0 of any item.
 	}
 
 **Examples:**
+
     var outputs = [<minecraft:log>] as IItemStack[];
     ReactionChamber.addRecipe(<minecraft:planks>,<liquid:water>,outputs,<Techguns:TechgunsAmmo:98>,5, 3, 7, 2, 4, 1000,0.0, "BREAK_ITEM", 25000);
     
     ReactionChamber.removeRecipe(<minecraft:redstone_block>, <liquid:lava>);
     
 
-# OTHER MACHINES DESCRIPTIONS COMING SOON
+# MORE DETAILS ON PARAMETERS COMING SOON
 
 # Example File
 
