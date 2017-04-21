@@ -204,14 +204,67 @@ When adding recipes, null is not valid, pass a stacksize of 0 of any item.
 
 **Examples:**
 
-   //stack size multipliers for inputs are ignored, only the passed amount counts, <minecraft:gunpowder>*5,1,... is stacksize 1
-  Fabricator.addRecipe(<minecraft:gunpowder>*5,1, <minecraft:planks>*5,3, <minecraft:coal:0>,1, "logWood",2, <minecraft:diamond>*2);
+    //stack size multipliers for inputs are ignored, only the passed amount counts, <minecraft:gunpowder>*5,1,... is stacksize 1
+    Fabricator.addRecipe(<minecraft:gunpowder>*5,1, <minecraft:planks>*5,3, <minecraft:coal:0>,1, "logWood",2, <minecraft:diamond>*2);
 
     //causes a Warning in the log because redstone is used in a different slot.
     Fabricator.addRecipe("ingotGold",1, "itemGunpowder",3, <minecraft:coal:0>,1, "dustRedstone",2, <minecraft:diamond>*2);
     //remove rad emitter recipe
     Fabricator.removeRecipe(<Techguns:TechgunsAmmo:108>);
   
+# Reaction Chamber
+
+    @ZenClass("mods.techguns.ReactionChamber")
+    public class ReactionChamberTweaker {
+
+	@ZenMethod
+	public static void addRecipe(IItemStack input,ILiquidStack fluid, IItemStack[] outputs, IItemStack beamFocus, int ticks, int requiredCompletion,
+			int preferredIntensity, int intensityMargin, int liquidLevel, int liquidConsumption, float instability, String risk, int RFTick){
+		MineTweakerAPI.apply(new addInputAction(TGMineTweakerHelper.toItemStackOreDict(input),fluid,outputs,
+				beamFocus,ticks,requiredCompletion,preferredIntensity,intensityMargin,
+				liquidLevel, liquidConsumption, instability, risk, RFTick));
+	}
+	
+	@ZenMethod
+	public static void addRecipe(String input,ILiquidStack fluid, IItemStack[] outputs, IItemStack beamFocus, int ticks, int requiredCompletion,
+			int preferredIntensity, int intensityMargin, int liquidLevel, int liquidConsumption, float instability, String risk, int RFTick){
+		MineTweakerAPI.apply(new addInputAction(TGMineTweakerHelper.toItemStackOreDict(input),fluid,outputs,
+				beamFocus,ticks,requiredCompletion,preferredIntensity,intensityMargin,
+				liquidLevel, liquidConsumption, instability, risk, RFTick));
+	}
+	
+	@ZenMethod
+	public static void addRecipe(IItemStack input,ILiquidStack fluid, IItemStack output, IItemStack beamFocus, int ticks, int requiredCompletion,
+			int preferredIntensity, int intensityMargin, int liquidLevel, int liquidConsumption, float instability, String risk, int RFTick){
+		MineTweakerAPI.apply(new addInputAction(TGMineTweakerHelper.toItemStackOreDict(input),fluid,new IItemStack[]{output},
+				beamFocus,ticks,requiredCompletion,preferredIntensity,intensityMargin,
+				liquidLevel, liquidConsumption, instability, risk, RFTick));
+	}
+
+	@ZenMethod
+	public static void addRecipe(String input,ILiquidStack fluid, IItemStack output, IItemStack beamFocus, int ticks, int requiredCompletion,
+			int preferredIntensity, int intensityMargin, int liquidLevel, int liquidConsumption, float instability, String risk, int RFTick){
+		MineTweakerAPI.apply(new addInputAction(TGMineTweakerHelper.toItemStackOreDict(input),fluid,new IItemStack[]{output},
+				beamFocus,ticks,requiredCompletion,preferredIntensity,intensityMargin,
+				liquidLevel, liquidConsumption, instability, risk, RFTick));
+	}
+
+	@ZenMethod
+	public static void removeRecipe(IItemStack input, ILiquidStack fluid){
+		MineTweakerAPI.apply(new removeInputAction(TGMineTweakerHelper.toItemStackOreDict(input), fluid));
+	}
+	
+	@ZenMethod
+	public static void removeRecipe(String input, ILiquidStack fluid){
+		MineTweakerAPI.apply(new removeInputAction(TGMineTweakerHelper.toItemStackOreDict(input), fluid));
+	}
+
+**Examples:**
+    var outputs = [<minecraft:log>] as IItemStack[];
+    ReactionChamber.addRecipe(<minecraft:planks>,<liquid:water>,outputs,<Techguns:TechgunsAmmo:98>,5, 3, 7, 2, 4, 1000,0.0, "BREAK_ITEM", 25000);
+    
+    ReactionChamber.removeRecipe(<minecraft:redstone_block>, <liquid:lava>);
+    
 
 # OTHER MACHINES DESCRIPTIONS COMING SOON
 
