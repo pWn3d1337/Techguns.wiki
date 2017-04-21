@@ -181,6 +181,38 @@ When adding recipes, null is not valid, pass a stacksize of 0 of any item.
     //remove all recipe(s) producing leather and no fluid
     ChemLab.removeRecipe(<minecraft:leather>,null);
    
+# Fabricator
+    @ZenClass("mods.techguns.Fabricator")
+    public class FabricatorTweaker {
+	
+	@ZenMethod
+	public static void removeRecipe(IItemStack output){
+		MineTweakerAPI.apply(new removeInputAction(output));
+	}
+	
+	@ZenMethod
+	public static void addRecipe(IItemStack input,int amount,IItemStack wire,int amount_wire, IItemStack powder, int amount_powder, IItemStack plate, int amount_plate, IItemStack output){
+	MineTweakerAPI.apply(new addInputAction(
+	   TGMineTweakerHelper.toItemStackOreDict(input),amount,
+	   TGMineTweakerHelper.toItemStackOreDict(wire), amount_wire,
+	   TGMineTweakerHelper.toItemStackOreDict(powder), amount_powder,
+	   TGMineTweakerHelper.toItemStackOreDict(plate), amount_plate,
+	   output));
+	}
+    ...
+    ... Every Combination of String and IItemStack for the 4 inputs ...
+
+**Examples:**
+
+   //stack size multipliers for inputs are ignored, only the passed amount counts, <minecraft:gunpowder>*5,1,... is stacksize 1
+  Fabricator.addRecipe(<minecraft:gunpowder>*5,1, <minecraft:planks>*5,3, <minecraft:coal:0>,1, "logWood",2, <minecraft:diamond>*2);
+
+    //causes a Warning in the log because redstone is used in a different slot.
+    Fabricator.addRecipe("ingotGold",1, "itemGunpowder",3, <minecraft:coal:0>,1, "dustRedstone",2, <minecraft:diamond>*2);
+    //remove rad emitter recipe
+    Fabricator.removeRecipe(<Techguns:TechgunsAmmo:108>);
+  
+
 # OTHER MACHINES DESCRIPTIONS COMING SOON
 
 # Example File
