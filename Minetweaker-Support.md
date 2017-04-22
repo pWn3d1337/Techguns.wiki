@@ -4,6 +4,9 @@ as of version 1.2_alphatest3 Techguns has support for minetweaker3.
 
 ## Ammo Press:
 
+Has 3 lists that state what items can be used in each input slot. Minetweaker's oredict entries work here. 
+**Rules:** Don't add the same item to two different lists, this won't work with automation
+
     @ZenClass("mods.techguns.AmmoPress")
     public class AmmoPressTweaker {
 	
