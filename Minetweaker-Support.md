@@ -2,6 +2,8 @@
 
 as of version 1.2_alphatest3 Techguns has support for minetweaker3.
 
+## Minetweaker support is not extensively tested, if you find bugs please report them. If you have questions, ask in the forum
+
 ## Ammo Press:
 
 Has 3 lists that state what items can be used in each input slot. Minetweaker's oredict entries work here. 
