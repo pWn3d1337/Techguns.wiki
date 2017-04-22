@@ -5,6 +5,7 @@ as of version 1.2_alphatest3 Techguns has support for minetweaker3.
 ## Ammo Press:
 
 Has 3 lists that state what items can be used in each input slot. Minetweaker's oredict entries work here. 
+
 **Rules:** Don't add the same item to two different lists, this won't work with automation
 
     @ZenClass("mods.techguns.AmmoPress")
@@ -45,6 +46,11 @@ Has 3 lists that state what items can be used in each input slot. Minetweaker's 
     AmmoPress.removeMetal2(<ore:ingotIron>);
 
 ## Metal Press
+
+Has two inputs, that can either be an ItemStack or a String. A String is an oreDict name. The inputs do not have stacksizes, also a recipe should use both inputs. The output is an ItemStack with a stacksize. The boolean allowSwap parameter should be true except when both inputs are the same. 
+
+Recipes can be removed by just the output, or by inputs and output, only makes a difference if more than 1 recipe has the same output.
+
     @ZenClass("mods.techguns.MetalPress")
     public class MetalPressTweaker {
 
@@ -97,7 +103,10 @@ Has 3 lists that state what items can be used in each input slot. Minetweaker's 
     
 ## Charging Station
 
+Very easy, just has one Input that can be String(OreDict name) or an ItemStack. Stacksize is not supported for the input.
 RFAmount is the total amount of RF required for charging, speed is dependant on RFAmount.
+
+Recipe removal is per input, because input is deterministic, the same output could be produced by different inputs.
 
     @ZenClass("mods.techguns.ChargingStation")
     public class CharginStationTweaker {
@@ -131,6 +140,15 @@ Examples:
     ChargingStation.removeRecipe("itemGunpowder");
 
 # ChemLab
+
+Way more complex than the machines before. The chemlab supports stack sizes. They are passed as argument after the ItemStack or String. The stacksize of a passed ItemStack is ignored, the passed amount parameter overrides it. The output ItemStack may be null. The inputs don't work with null because minetweaker has problems selecting the correct method because null can't be resolved to a type. To indicate an empty (null) input, just pass an amount of 0 and any itemstack.
+
+**Rules**
+
+Input1 must not be empty (null). At least one output must exist (either liquid or ItemStack).
+AllowSwap should only be true if both inputs are !=null and have the same stacksize. Both inputs should also not be the same item. rfTick is the amount of RF per tick. A liquid with amount 0 (<liquid:water>*0) is equal to no liquid.
+
+Recipe removal is per output Item and output Fluid. One of these two can be null.
 
     @ZenClass("mods.techguns.ChemLab")
     public class ChemLabTweaker {
@@ -185,6 +203,24 @@ When adding recipes, null is not valid, pass a stacksize of 0 of any item.
     ChemLab.removeRecipe(<minecraft:leather>,null);
    
 # Fabricator
+
+Also very complex, it has 4 inputs that either ItemStack or String and 4 amounts. The amount parameter overrides the stacksizes of passed itemstacks.
+
+**Rules**
+An item should only belong into one of the 4 slots. Therefore an item that is used in the wire slot should not be used in the plate slot in another recipe. This will destroy automation. There may be a warning in the minetweaker log if such a recipe is added, but not for the main input slot.
+
+**Input slots:**
+
+Main: ingots, any item
+
+wire: wires, chipsets
+
+powder: redstone, mechanical parts. Maybe glowstone, lapis, gunpowder would fit this slot. Also gears or screws or whatever.
+
+plate: plates, plasticSheet
+
+Be careful not to use an item in two different slots in different recipes.
+
     @ZenClass("mods.techguns.Fabricator")
     public class FabricatorTweaker {
 	
@@ -216,6 +252,28 @@ When adding recipes, null is not valid, pass a stacksize of 0 of any item.
     Fabricator.removeRecipe(<Techguns:TechgunsAmmo:108>);
   
 # Reaction Chamber
+
+The input item is ItemStack/String and has no stacksize. The Liquid input parameter indicates the type, not the amount and should not be null. Outputs are passed as IItemStack[], up to size 4, see examples on how it's passed. (you must import IItemStack in the zenscript). The beamfocus must be a valid reaction beam focus, currently this should always be <Techguns:TechgunsAmmo:98> which is the heatray.
+
+Other parameters:
+
+                byte ticks; //time of reaction in ReactionTicks, one ReactionTick is 3 seconds
+		
+		byte requiredCompletion; //Required completion level for success
+		byte preferredIntensity; //[0-10]
+		byte intensityMargin; //[0-10]
+		byte liquidLevel; //[0-10] in Buckets
+
+		short liquidConsumtion; // < LiquidLevel*1000; in milliBuckets
+		float instability; //[0.0f-1.0f] chance to change preferredIntensity per ReactionTick
+
+**RiskType** is an enum and passed as String, valid are: NONE, BREAK_ITEM, RAD_LOW, RAD_MEDIUM, RAD_HIGH, EXPLOSION_LOW, EXPLOSION_MEDIUM, EXPLOSION_HIGH, UNFORSEEN_CONSEQUENCES
+
+For now this is not implemented and the machine will always break the item whem the recipe fails.
+
+**RFTick** is the amount of RF needed for a reactionTick (every 3 seconds, so RF/gametick is 1/30 of that). The machine has a buffer of 1million RF, this is the maximum that can be used.
+
+Recipe Removal is per input and fluid type.
 
     @ZenClass("mods.techguns.ReactionChamber")
     public class ReactionChamberTweaker {
@@ -269,8 +327,29 @@ When adding recipes, null is not valid, pass a stacksize of 0 of any item.
     
     ReactionChamber.removeRecipe(<minecraft:redstone_block>, <liquid:lava>);
     
+# Custom Ore Clusters
+To be able to use custom ore clusters you must set **"addCustomOreCluster"** to true in the config under the general section. There are 16 available slots (metadata values) that can be set in the block type.
 
-# MORE DETAILS ON PARAMETERS COMING SOON
+Id is the metadata to set the type for. MiningLevel is ore HardnessLevel between 1 and 3 currently. 0 is not valid. Common ores have 1, rare ores have 3.
+r,g,b is color between 0 and 1 to colorize the texture overlay. Texturetype is between 0 and 3. 0 is the IronOre cluster texure, 1 is the small parts textures (coal, lapis). 2 is shiny the gem texture (diamond). 3 is the oil texture. The multipliers are multipliers on output and power requirement for this type, the same as you can set them in the config file for the predefined types.
+
+
+    @ZenClass("mods.techguns.OreCluster")
+    public class OreClusterTweaker {
+
+	@ZenMethod
+	public static void addOreCluster(int id, IItemStack ore, int miningLevel, float r, float g, float b, int textureType, float multPower, float multAmount){
+		MineTweakerAPI.apply(new addOreClusterType(id, ore, miningLevel, r, g, b, textureType, multPower, multAmount));
+	}
+
+**Example:**
+    //Set metadata 0 to a Wood Planks ore clusters with shitty color
+    OreCluster.addOreCluster(0,<minecraft:planks>,1,0.4,0.4,0.0,3,0.5,2.5);
+
+To spawn a custom ore cluster in the world use cofhcore world spawn. [Wiki Page](https://github.com/pWn3d1337/Techguns/wiki/Ore-Cluster-Worldspawn)
+Use this block entry to indicate the block type.
+
+    "block": {"name": "Techguns:oreClusterCustom", "metadata": 0},
 
 # Example File
 
