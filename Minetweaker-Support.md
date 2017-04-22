@@ -345,6 +345,7 @@ r,g,b is color between 0 and 1 to colorize the texture overlay. Texturetype is b
 	}
 
 **Example:**
+
     //Set metadata 0 to a Wood Planks ore clusters with shitty color
     OreCluster.addOreCluster(0,<minecraft:planks>,1,0.4,0.4,0.0,3,0.5,2.5);
 
