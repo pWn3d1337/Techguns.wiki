@@ -4,7 +4,7 @@ as of version 1.2_alphatest3 Techguns has support for minetweaker3.
 
 ## Minetweaker support is not extensively tested, if you find bugs please report them. If you have questions, ask in the forum
 
-## IMPORTS: to use the short names Fabricator.addRecipe(... instead of mods.techguns.Fabricator.addRecipe(.. you must import the classes, see the example file at the bottom [LINK](https://github.com/pWn3d1337/Techguns/wiki/Minetweaker-Support#example-file)
+## IMPORTS: to use the short names like Fabricator.addRecipe(... instead of mods.techguns.Fabricator.addRecipe(.. you must import the classes, see the example file at the bottom [LINK](https://github.com/pWn3d1337/Techguns/wiki/Minetweaker-Support#example-file)
 
 
 ## Ammo Press:
